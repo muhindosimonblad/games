@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <style>
+    *{
+      padding: 0;
+      margin: 0;
+    }
+    .page{
+      align-items: center;
+      text-align: center;
+      padding: 3% 3%;
+      height: 100vh;
+      width: 100%;
+      min-width: 360px;
+      background-image: linear-gradient(rgba(3,5,40,0.5),rgba(3,5,40,0.5));
+    }
+    .game{
+      font-size: 27px;
+    }
+    h3{
+      color: chartreuse;
+      padding: 1%;
+    }
+    #guess{
+      font-size: 20px;
+      border-radius: 12px;
+      padding: 1%;
+    }
+    #guess::placeholder{
+      font-size: 20px;
+      color: blue;
+    }
+    button{
+      padding: 1% 2%;
+      font-size: 20px;
+      border-radius: 8px;
+      font-style: italic;
+      color: black;
+      background-color: aqua;
+      font-weight: 700;
+      transition: 0.5s;
+    }
+    button:hover{
+      background-color: chartreuse;
+      color: blue;
+    }
+     a{
+      color: white;
+      text-decoration: none;
+      background-color: black;
+      padding: 1% 2%;
+      border-radius: 0.5em;
+      margin-right: 80%;
+    }
+
+  </style>
+
+  <section class="page">
+    <br><br><br>
+    <a href="index.html">BACK</a>
+    <div class="game">
+      <h3>NUMBER GAME</h3>
+
+      <p id="result"></p>
+      <br><br><br><br>
+      <input type="number" id="guess" placeholder="Guess a number"> <br><br>
+
+      <button onclick="checkguess()">PLAY 🤦‍♂️</button>
+    </div>
+    <br><br><br>
+    
+  </section>
+  <script src="game.js"></script>
+  
+</body>
+</html>
